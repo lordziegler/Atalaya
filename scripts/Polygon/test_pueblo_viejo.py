@@ -1,6 +1,6 @@
-"""Acceptance tests for data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp.
+"""Acceptance tests for data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp.
 
-Tests 1-6 follow docs/Poligono/HANDOFF-poligono-RNSC-Pueblo-Viejo.md section 5; A-C are extra checks.
+Tests 1-6 follow docs/Polygon/HANDOFF-polygon-RNSC-Pueblo-Viejo.md section 5; A-C are extra checks.
 Test 7 (satellite position check) is visual and is documented in the handoff, not automated here.
 usage: python3 test_pueblo_viejo.py   (exit code 1 if any test fails)
 """
@@ -16,8 +16,8 @@ ogr.UseExceptions()
 
 SHP = D.OUT_SHP
 LYR = SHP.stem
-MALLAMA = D.ROOT / "data/Poligono/Mallama/Mallama_MAGNA9377.shp"
-AZUFRAL = D.ROOT / "docs/Poligono/fuentes/RUNAP_PNR_Volcan_Azufral_Chaitan_ap615.geojson"
+MALLAMA = D.ROOT / "data/Polygon/Mallama/Mallama_MAGNA9377.shp"
+AZUFRAL = D.ROOT / "docs/Polygon/sources/RUNAP_PNR_Volcan_Azufral_Chaitan_ap615.geojson"
 results = []
 
 

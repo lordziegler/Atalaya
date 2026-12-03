@@ -3,7 +3,7 @@
 The pipeline maps vegetation **strata** (BA, AR, PA, PC) at 10 m in the RNSC Pueblo Viejo study area. It has two
 implementations, one in Python (scikit-learn) and one in R (ranger through tidymodels), that are built to be compared
 on equal terms. A **species** stage uses the same scripts (`species` argument) but needs field labels, and none exist
-yet. Results, decisions and risks are in `docs/Sentinel2/HANDOFF-sentinel2-rf-estratos.md`.
+yet. Results, decisions and risks are in `docs/Sentinel2/HANDOFF-sentinel2-rf-strata.md`.
 
 ## Stages and scripts
 
@@ -11,12 +11,12 @@ yet. Results, decisions and risks are in `docs/Sentinel2/HANDOFF-sentinel2-rf-es
 |---|---|---|
 | 1 Ingestion: STAC search, scene screening, 10 m clips | `download_s2_l2a.py` | shared |
 | 2–4 BOA offset, SCL cloud mask, median composite, topographic correction, indices, texture, DEM | `build_features_s2.py` | shared |
-| 5 Sampling and labels | `sample_points_s2.py` (photo), `../Campo/design_field_plots.py` (field) | shared |
-| 5–6 Training table, predictor-redundancy check | `02_extraccion_features.py` | `02_extraccion_features.R` |
-| 7–8 Nested spatial-CV tuning, out-of-fold predictions, final model | `03_entrenamiento.py` | `03_entrenamiento.R` |
-| 9 Validation metrics, baseline, learning curve, calibration | `04_validacion.py` | `04_validacion.R` |
-| 10–11 Map, class probabilities, area of applicability, areas | `05_prediccion.py` | `05_prediccion.R` (+ EPSG:9377 deliverables, k-means types) |
-| 12 Figures; Python-vs-R comparison | `06_reporte.py` | `06_reporte.R`; `docs/Sentinel2/REPORT-rf-template.qmd` |
+| 5 Sampling and labels | `sample_points_s2.py` (photo), `../Field/design_field_plots.py` (field) | shared |
+| 5–6 Training table, predictor-redundancy check | `02_extract_features.py` | `02_extract_features.R` |
+| 7–8 Nested spatial-CV tuning, out-of-fold predictions, final model | `03_train.py` | `03_train.R` |
+| 9 Validation metrics, baseline, learning curve, calibration | `04_validate.py` | `04_validate.R` |
+| 10–11 Map, class probabilities, area of applicability, areas | `05_predict.py` | `05_predict.R` (+ EPSG:9377 deliverables, k-means types) |
+| 12 Figures; Python-vs-R comparison | `06_report.py` | `06_report.R`; `docs/Sentinel2/REPORT-rf-template.qmd` |
 
 Stages 1–5 exist once on purpose. The comparison has to hold the predictors fixed. Two composites built
 independently would compare two versions of the feature engineering, not two random-forest implementations.
@@ -33,16 +33,16 @@ Rscript scripts/Sentinel2/requirements.R
 
 ```bash
 T=stratum   # or species, once field plots carry dom_sp1 (species needs the stratum map of the same language)
-for s in 02_extraccion_features 03_entrenamiento 04_validacion 05_prediccion 06_reporte; do
+for s in 02_extract_features 03_train 04_validate 05_predict 06_report; do
   Rscript scripts/Sentinel2/$s.R $T
 done
-for s in 02_extraccion_features 03_entrenamiento 04_validacion 05_prediccion 06_reporte; do
+for s in 02_extract_features 03_train 04_validate 05_predict 06_report; do
   .venv/bin/python scripts/Sentinel2/$s.py $T
 done
 quarto render docs/Sentinel2/REPORT-rf-template.qmd -P target:$T
 ```
 
-- Run R first, because `06_reporte.py` compares against the R outputs.
+- Run R first, because `06_report.py` compares against the R outputs.
 - On 8 cores the stratum target takes about 2 min in R and 4 min in Python.
 - Both are deterministic for a fixed seed and thread count.
 
@@ -57,7 +57,7 @@ scripts/Sentinel2/
 data/Sentinel2/results/
   py/<target>/  R/<target>/   training.csv oof.csv tuning.csv importance.csv metrics.csv confusion.csv
                               calibration.csv learning_curve.csv map.tif areas.csv fig_*.png
-                              model.joblib (py) | model.rds, estratos_9377.tif, tipos_9377.tif, tipos_resumen.csv (R)
+                              model.joblib (py) | model.rds, strata_9377.tif, types_9377.tif, types_summary.csv (R)
   comparison_<target>.csv     Python vs R
 ```
 
@@ -101,7 +101,7 @@ All reflectances are the per-pixel median of clear Sentinel-2 L2A observations f
 
 ## Python vs R: what is equal and what is not
 
-**Equal by construction (`06_reporte.py` stops if not):**
+**Equal by construction (`06_report.py` stops if not):**
 - The training table: ids, labels, blocks, folds, and predictor values to 1e-9.
 - Class order.
 - Metric definitions: Python's `metrics()` on R's out-of-fold predictions reproduces R's `metrics.csv` to 1e-12.

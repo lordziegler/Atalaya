@@ -1,6 +1,6 @@
 <PAMDataset>
   <PAMRasterBand band="1">
-    <Description>estrato</Description>
+    <Description>stratum</Description>
     <CategoryNames>
       <Category></Category>
       <Category>BA</Category>

@@ -1,4 +1,4 @@
-# 04 - Validation metrics from spatial cross-validation. Same models, metrics and outputs as 04_validacion.py
+# 04 - Validation metrics from spatial cross-validation. Same models, metrics and outputs as 04_validate.py
 # (see its docstring): rf (nested, from 03), rf_confident, rf_spatial, rf_random (row-wise CV, optimistic when
 # neighbours leak), logreg baseline (nnet multinomial, decay = 0.5 ~ sklearn C = 1), block-bootstrap 95 % intervals,
 # per-fold OA, calibration and learning curve. Agreement with reference labels, not map accuracy (Olofsson et al. 2014).

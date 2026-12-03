@@ -6,15 +6,16 @@ design that can later test that map against the ground.
 
 ## What is here
 
-- **Study area** (`data/Poligono/`). The reserve outline, 579.7 ha, digitised from Map 3 of Navas Rubio et al. (2008).
+- **Study area** (`data/Polygon/`). The reserve outline, 579.7 ha, digitised from Map 3 of Navas Rubio et al. (2008).
   Treat it as a study-area boundary, not a legal one: the registration was cancelled in 2023 and I have not found
   a cadastral boundary.
 - **Vegetation strata** (`scripts/Sentinel2/`, `data/Sentinel2/`). A 10 m random-forest classification of
-  high-Andean forest, shrubland/subpáramo, páramo and pasture/crops. Predictors come from a 2022–2026 median
+  high-Andean forest (BA), shrubland/subpáramo (AR), páramo (PA) and pasture/crops (PC); the codes are Spanish
+  acronyms, kept because labels, models and field files already use them. Predictors come from a 2022–2026 median
   composite of Sentinel-2 L2A (topographically corrected bands, spectral indices, NIR texture) plus terrain from the
   Copernicus DEM. The model is written twice, in Python (scikit-learn) and R (ranger via tidymodels), on the same
   training table, so the two implementations can be compared directly.
-- **Field design** (`scripts/Campo/`, `data/Campo/`). Validation, training and inventory plot locations drawn from
+- **Field design** (`scripts/Field/`, `data/Field/`). Validation, training and inventory plot locations drawn from
   the strata map, as GeoPackage and GPX.
 
 ## Where it stands
@@ -38,7 +39,7 @@ Stages 02–06 and the differences between the Python and R versions are describ
 
 Not in the repository: the scene clips, the Esri World Imagery mosaic and chip sheets used for labelling (rebuilt by
 `sample_points_s2.py`), working notes, superseded runs, and the source documents for the polygon. Without those
-documents `scripts/Poligono/` will not run, although its output is included.
+documents `scripts/Polygon/` will not run, although its output is included.
 
 ## Data
 

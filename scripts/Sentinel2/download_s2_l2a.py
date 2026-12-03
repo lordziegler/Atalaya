@@ -25,7 +25,7 @@ gdal.SetConfigOption("GDAL_HTTP_MAX_RETRY", "5")
 gdal.SetConfigOption("GDAL_HTTP_RETRY_DELAY", "2")
 
 ROOT = Path(__file__).resolve().parents[2]
-POLY = ROOT / "data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
+POLY = ROOT / "data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
 OUT = ROOT / "data/Sentinel2"
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1/search"
 TOKEN_URL = "https://planetarycomputer.microsoft.com/api/sas/v1/token/sentinel-2-l2a"

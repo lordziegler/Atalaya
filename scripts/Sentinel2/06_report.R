@@ -1,4 +1,4 @@
-# 06 - Figures for the R pipeline (same set as 06_reporte.py). The Python-vs-R comparison lives in 06_reporte.py,
+# 06 - Figures for the R pipeline (same set as 06_report.py). The Python-vs-R comparison lives in 06_report.py,
 # and docs/Sentinel2/REPORT-rf-template.qmd assembles both.
 # outputs: data/Sentinel2/results/R/<target>/{fig_importance.png, fig_confusion.png, fig_learning_curve.png, fig_maps.png}
 

@@ -2,7 +2,7 @@
 
 Inputs : data/Sentinel2/clips/*.tif (download_s2_l2a.py), Copernicus DEM GLO-30 (Planetary Computer).
 Output : data/Sentinel2/features_<start>_<end>.tif with bands
-         blue green red re1 re2 re3 nir nir08 swir1 swir2  (median C-corrected surface reflectance)
+         blue green red re1 re2 re3 nir nir08 swir1 swir2  (median topographically corrected surface reflectance)
          NDVI EVI SAVI NDMI NBR NDRE CIre MSI, tex_nir (5x5 std of 10 m NIR), elevation slope northness eastness,
          illum (median cos incidence), n_clear, in_poly
 Masking: SCL not in {4, 5, 6}, dilated by CLOUD_BUFFER px; DN = 0; reflectance outside (0, 1].
@@ -28,7 +28,7 @@ from osgeo import gdal, ogr
 gdal.UseExceptions()
 ROOT = Path(__file__).resolve().parents[2]
 CLIPS = ROOT / "data/Sentinel2/clips"
-POLY = ROOT / "data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
+POLY = ROOT / "data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
 START = sys.argv[1] if len(sys.argv) > 1 else "2022-01-01"
 END = sys.argv[2] if len(sys.argv) > 2 else "2026-12-31"
 OUT = ROOT / f"data/Sentinel2/features_{START[:4]}_{END[:4]}.tif"

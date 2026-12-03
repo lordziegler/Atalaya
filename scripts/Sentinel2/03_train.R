@@ -1,4 +1,4 @@
-# 03 - Tuning and training with nested spatial CV (tidymodels + ranger). Same design as 03_entrenamiento.py:
+# 03 - Tuning and training with nested spatial CV (tidymodels + ranger). Same design as 03_train.py:
 # outer = spatial block folds of 02; inner = leave-one-fold-out over the other folds, full config grid;
 # best = highest inner accuracy, ties -> larger min_n, then smaller mtry. parsnip fits ranger with
 # probability = TRUE (leaf class frequencies averaged over trees, like sklearn predict_proba); class = argmax.

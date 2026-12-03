@@ -1,7 +1,7 @@
 """Digitize the RNSC "Pueblo Viejo" perimeter from Map 3 of Navas Rubio, Ceron Solarte & Ceron Rengifo
-(2008, Tendencias IX(1), U. Narino) and write data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp (EPSG:9377).
+(2008, Tendencias IX(1), U. Narino) and write data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp (EPSG:9377).
 
-Method (context: docs/Poligono/HANDOFF-poligono-RNSC-Pueblo-Viejo.md):
+Method (context: docs/Polygon/HANDOFF-polygon-RNSC-Pueblo-Viejo.md):
 1. Mask the fill colours of microcuencas A-J; a morphological closing bridges internal lines and labels.
 2. Cut the mask along the thick perimeter line that crosses lobe A (vertex 16 -> top of lobe J). The strip
    of lobe A south of that line is outside the drawn reserve perimeter: with the cut, lobe A matches the
@@ -26,8 +26,8 @@ gdal.UseExceptions()
 ogr.UseExceptions()
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC = ROOT / "docs/Poligono/fuentes/UNarino2008_PuebloViejo_Mapa3_red_hidrica_p12.png"
-OUT_SHP = ROOT / "data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
+SRC = ROOT / "docs/Polygon/sources/UNarino2008_PuebloViejo_Map3_drainage_p12.png"
+OUT_SHP = ROOT / "data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
 
 # Upper-left / lower-right corners of the PNG in EPSG:21896 (grid verified at 16 intersections)
 ULX, ULY, LRX, LRY = 919449.40, 609070.14, 923251.51, 603490.95
@@ -196,16 +196,16 @@ def write_shp(geom):
     ds = drv.CreateDataSource(str(OUT_SHP))
     lyr = ds.CreateLayer(OUT_SHP.stem, srs, ogr.wkbPolygon, options=["ENCODING=UTF-8"])
     attrs = [
-        ("nombre", ogr.OFTString, 40, 0, "Pueblo Viejo"),
-        ("categoria", ogr.OFTString, 60, 0, "Reserva Natural de la Sociedad Civil"),
-        ("estado", ogr.OFTString, 40, 0, "CANCELADA (Res. 323/2023)"),
-        ("res_reg", ogr.OFTString, 40, 0, "Res. 207 de 2003-08-22 (PNN)"),
-        ("fmi", ogr.OFTString, 12, 0, "254-18640"),
+        ("name", ogr.OFTString, 40, 0, "Pueblo Viejo"),
+        ("category", ogr.OFTString, 60, 0, "Civil Society Nature Reserve (RNSC)"),
+        ("status", ogr.OFTString, 40, 0, "CANCELLED (Res. 323/2023)"),
+        ("reg_act", ogr.OFTString, 40, 0, "PNN Res. 207 of 2003-08-22"),
+        ("land_title", ogr.OFTString, 12, 0, "254-18640"),
         ("area_ha", ogr.OFTReal, 10, 2, area_ha),
-        ("area_res", ogr.OFTInteger, 6, 0, 275),
-        ("fuente", ogr.OFTString, 80, 0, "U. Narino 2008, Mapa 3, georef. EPSG:21896"),
-        ("escala", ogr.OFTString, 30, 0, "~1:25,000 (4.5 m/px)"),
-        ("nota", ogr.OFTString, 160, 0, "Perimeter as drawn on Map 3 (thick line; excludes the lobe-A strip "
+        ("area_act", ogr.OFTInteger, 6, 0, 275),
+        ("source", ogr.OFTString, 80, 0, "U. Narino 2008, Map 3, georef. EPSG:21896"),
+        ("scale", ogr.OFTString, 30, 0, "~1:25,000 (4.5 m/px)"),
+        ("note", ogr.OFTString, 160, 0, "Perimeter as drawn on Map 3 (thick line; excludes the lobe-A strip "
                                         "south of it). Study-area boundary, not the legal RNSC boundary"),
     ]
     for name, typ, width, prec, _ in attrs:

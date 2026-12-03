@@ -5,7 +5,7 @@ seed: 20261124
 features: data/Sentinel2/features_2022_2026.tif       # build_features_s2.py (EPSG:32617, 10 m)
 points: data/Sentinel2/training/points.csv             # sample_points_s2.py
 labels: data/Sentinel2/training/labels.csv             # photo-interpretation of ESRI ~0.6 m imagery, not field truth
-field_plots: data/Campo/parcelas_campo_MAGNA9377.gpkg  # layer "plots"; purpose == validation is never read
+field_plots: data/Field/field_plots_MAGNA9377.gpkg  # layer "plots"; purpose == validation is never read
 reserve_area_ha: 579.68                                # geodesic area of the reserve polygon
 results: data/Sentinel2/results                        # outputs: <results>/<py|R>/<target>/
 
@@ -20,7 +20,7 @@ max_abs_spearman: 0.995
 
 targets:
   stratum:
-    classes: [BA, AR, PA, PC]   # map codes 1..4, same as the delivered estratos_9377.tif
+    classes: [BA, AR, PA, PC]   # 1..4 in strata_9377.tif: high-Andean forest, shrubland/subpáramo, páramo, pasture/crops
   species:                      # hierarchical stage 2: trained and predicted only inside `within`
     within: [BA]
     min_cover: 50               # dom_sp1_cov (%) needed to give a 10 m pixel one species label

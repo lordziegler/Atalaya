@@ -17,7 +17,7 @@ proximity does not bias a design-based estimate of a fixed map, but a validation
 training.
 
 usage: python3 design_field_plots.py
-outputs: data/Campo/parcelas_campo_MAGNA9377.gpkg (layers: plots, inventory_records), data/Campo/parcelas_campo.gpx
+outputs: data/Field/field_plots_MAGNA9377.gpkg (layers: plots, inventory_records), data/Field/field_plots.gpx
 """
 from pathlib import Path
 
@@ -27,11 +27,11 @@ from osgeo import gdal, ogr, osr
 gdal.UseExceptions()
 ogr.UseExceptions()
 ROOT = Path(__file__).resolve().parents[2]
-STRATA = ROOT / "data/Sentinel2/results/R/stratum/estratos_9377.tif"
-TYPES = ROOT / "data/Sentinel2/results/R/stratum/tipos_9377.tif"
+STRATA = ROOT / "data/Sentinel2/results/R/stratum/strata_9377.tif"
+TYPES = ROOT / "data/Sentinel2/results/R/stratum/types_9377.tif"
 FEAT = ROOT / "data/Sentinel2/features_2022_2026.tif"
-POLY = ROOT / "data/Poligono/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
-OUT = ROOT / "data/Campo"
+POLY = ROOT / "data/Polygon/RNSC_PuebloViejo/RNSC_PuebloViejo_MAGNA9377.shp"
+OUT = ROOT / "data/Field"
 SEED = 20261126
 CLASSES = {1: "BA", 2: "AR", 3: "PA", 4: "PC"}
 N_VAL = {1: 45, 2: 40, 3: 55, 4: 40}   # 180; >= 40 for the small classes
@@ -163,7 +163,7 @@ if __name__ == "__main__":
 
     # ---- write GeoPackage (design fields + empty observation fields for QField) --------------------------
     OUT.mkdir(parents=True, exist_ok=True)
-    gpkg = OUT / "parcelas_campo_MAGNA9377.gpkg"
+    gpkg = OUT / "field_plots_MAGNA9377.gpkg"
     if gpkg.exists():
         gpkg.unlink()
     srs = osr.SpatialReference()
@@ -227,7 +227,7 @@ if __name__ == "__main__":
         rec.CreateField(ogr.FieldDefn(name, typ_))
     ds = None
 
-    gdal.VectorTranslate(str(OUT / "parcelas_campo.gpx"), str(gpkg), format="GPX", dstSRS="EPSG:4326",
+    gdal.VectorTranslate(str(OUT / "field_plots.gpx"), str(gpkg), format="GPX", dstSRS="EPSG:4326",
                          SQLStatement="SELECT plot_id AS name, purpose || ' p' || priority || ' ' || map_class AS desc, "
                                       "geom FROM plots", SQLDialect="SQLITE", layerName="waypoints")
 

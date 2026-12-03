@@ -1,5 +1,5 @@
 # 02 - Training table: one row per labelled 10 m pixel with its predictors, spatial block and CV fold.
-# Same rules as 02_extraccion_features.py (see its docstring); 06_reporte.py checks both tables are identical.
+# Same rules as 02_extract_features.py (see its docstring); 06_report.py checks both tables are identical.
 # Validation plots (V###) are never read: they are the independent sample for map accuracy (Olofsson et al. 2014).
 # output: data/Sentinel2/results/R/<target>/training.csv
 

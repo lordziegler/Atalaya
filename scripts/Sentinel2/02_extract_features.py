@@ -5,7 +5,7 @@ Unit = the 10 m pixel of the feature stack (EPSG:32617), the same unit as the ma
   species: field plots with dom_sp1 covering >= min_cover % of the pixel, inside the `within` strata.
 Only field plots with purpose training/inventory are read. Validation plots (V###) are the independent probability
 sample for map accuracy (Olofsson et al. 2014) and must never enter training or CV.
-A field label replaces a photo label on the same pixel. 02_extraccion_features.R writes the same table; 06_* checks it.
+A field label replaces a photo label on the same pixel. 02_extract_features.R writes the same table; 06_* checks it.
 
 output: data/Sentinel2/results/py/<target>/training.csv
 """
