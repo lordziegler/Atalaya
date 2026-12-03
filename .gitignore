@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Scene clips: re-downloadable with the download_*.py scripts (~650 MB)
+**/clips/
+
+# Esri World Imagery exports (redistribution not permitted); regenerate with sample_points*.py
+**/esri_32617.tif
+**/training/sheets/
+
+# Third-party PDFs; citations in docs/Poligono/HANDOFF-poligono-RNSC-Pueblo-Viejo.md
+docs/Poligono/**/*.pdf

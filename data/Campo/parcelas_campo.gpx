@@ -1,0 +1,1502 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 3.13.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<bounds minlat="1.024776248940289" minlon="-77.797563504549174" maxlat="1.055815417945229" maxlon="-77.768910174760265"/>                                       
+</metadata>
+<wpt lat="1.055092767614396" lon="-77.77815274599223">
+  <name>V001</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.033424669309725" lon="-77.792545975803577">
+  <name>V002</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.046328670685651" lon="-77.788174968250715">
+  <name>V003</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.047692303800937" lon="-77.781187997732502">
+  <name>V004</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.050308700873878" lon="-77.780654355981667">
+  <name>V005</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.04678528276343" lon="-77.784501943977105">
+  <name>V006</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.031893609749426" lon="-77.791110049552458">
+  <name>V007</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.051021099474756" lon="-77.786569263647038">
+  <name>V008</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.052112403338483" lon="-77.780746709300232">
+  <name>V009</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.037573157489002" lon="-77.792731424309707">
+  <name>V010</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.048861760784106" lon="-77.783161052535604">
+  <name>V011</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.053284206440102" lon="-77.781196517044975">
+  <name>V012</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.03667316818287" lon="-77.791475641619201">
+  <name>V013</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.052291817599473" lon="-77.781374209241704">
+  <name>V014</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.037299847544492" lon="-77.794523045168674">
+  <name>V015</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.046508638819237" lon="-77.788444049628097">
+  <name>V016</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.045073570912548" lon="-77.783244901415785">
+  <name>V017</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.03783687692025" lon="-77.797211896731454">
+  <name>V018</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.053555614608662" lon="-77.780659308926559">
+  <name>V019</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.040456230316143" lon="-77.794707017337103">
+  <name>V020</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.039553367551277" lon="-77.795332862420054">
+  <name>V021</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.054548282419073" lon="-77.780302410699278">
+  <name>V022</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.047589964004688" lon="-77.78907291227857">
+  <name>V023</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.031077130858244" lon="-77.794244881669485">
+  <name>V024</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.052925656309956" lon="-77.779762308067262">
+  <name>V025</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.054098154464165" lon="-77.779764098983222">
+  <name>V026</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.030083949998588" lon="-77.794960203718119">
+  <name>V027</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.028280418291008" lon="-77.794778301507819">
+  <name>V028</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.051217261142246" lon="-77.776354746209563">
+  <name>V029</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.031344296819256" lon="-77.79648531369341">
+  <name>V030</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.030714328386167" lon="-77.795588357202703">
+  <name>V031</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.049213815908326" lon="-77.788806577565921">
+  <name>V032</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.046445855862325" lon="-77.770612803408895">
+  <name>V033</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.048308449329387" lon="-77.791045259735455">
+  <name>V034</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.031527264986961" lon="-77.794783165005342">
+  <name>V035</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.032611592055636" lon="-77.793440770810591">
+  <name>V036</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.052380623770296" lon="-77.782270381207709">
+  <name>V037</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.033326837876985" lon="-77.797563504549174">
+  <name>V038</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.040639495539601" lon="-77.79282565834346">
+  <name>V039</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.035949319118693" lon="-77.792997781939931">
+  <name>V040</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.049314930449332" lon="-77.78172808675599">
+  <name>V041</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.046247027740604" lon="-77.7826194585015">
+  <name>V042</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.032787608971104" lon="-77.796308278646265">
+  <name>V043</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.051836286129712" lon="-77.784330429380191">
+  <name>V044</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.049037721238333" lon="-77.78602862212098">
+  <name>V045</name>
+  <desc>validation p1 BA</desc>
+</wpt>
+<wpt lat="1.03801835356229" lon="-77.796495360840254">
+  <name>V046</name>
+  <desc>validation p2 BA</desc>
+</wpt>
+<wpt lat="1.047593969453006" lon="-77.786474439478198">
+  <name>V047</name>
+  <desc>validation p3 BA</desc>
+</wpt>
+<wpt lat="1.051394465012112" lon="-77.778415912665409">
+  <name>V048</name>
+  <desc>validation p4 BA</desc>
+</wpt>
+<wpt lat="1.032338976646975" lon="-77.794784383276721">
+  <name>V049</name>
+  <desc>validation p5 BA</desc>
+</wpt>
+<wpt lat="1.036221394677056" lon="-77.792012572300237">
+  <name>V050</name>
+  <desc>validation p6 BA</desc>
+</wpt>
+<wpt lat="1.036036363741001" lon="-77.795058749033288">
+  <name>V051</name>
+  <desc>validation p7 BA</desc>
+</wpt>
+<wpt lat="1.029813107550132" lon="-77.795139000492711">
+  <name>V052</name>
+  <desc>validation p8 BA</desc>
+</wpt>
+<wpt lat="1.037657867858789" lon="-77.796315613913066">
+  <name>V053</name>
+  <desc>validation p9 BA</desc>
+</wpt>
+<wpt lat="1.032704099438129" lon="-77.791917681697527">
+  <name>V054</name>
+  <desc>validation p10 BA</desc>
+</wpt>
+<wpt lat="1.04768098390039" lon="-77.788535435277112">
+  <name>V055</name>
+  <desc>validation p11 BA</desc>
+</wpt>
+<wpt lat="1.051204806702936" lon="-77.784419069007768">
+  <name>V056</name>
+  <desc>validation p12 BA</desc>
+</wpt>
+<wpt lat="1.028372509192317" lon="-77.793524020608913">
+  <name>V057</name>
+  <desc>validation p13 BA</desc>
+</wpt>
+<wpt lat="1.044891673375646" lon="-77.784230260546636">
+  <name>V058</name>
+  <desc>validation p14 BA</desc>
+</wpt>
+<wpt lat="1.045724720937679" lon="-77.770342896965687">
+  <name>V059</name>
+  <desc>validation p15 BA</desc>
+</wpt>
+<wpt lat="1.035409816353848" lon="-77.791921748536566">
+  <name>V060</name>
+  <desc>validation p16 BA</desc>
+</wpt>
+<wpt lat="1.035403938883115" lon="-77.795774607216089">
+  <name>V061</name>
+  <desc>validation p17 BA</desc>
+</wpt>
+<wpt lat="1.051836978992187" lon="-77.783882413807106">
+  <name>V062</name>
+  <desc>validation p18 BA</desc>
+</wpt>
+<wpt lat="1.035404349091066" lon="-77.795505803832327">
+  <name>V063</name>
+  <desc>validation p19 BA</desc>
+</wpt>
+<wpt lat="1.029361477205839" lon="-77.79558633014139">
+  <name>V064</name>
+  <desc>validation p20 BA</desc>
+</wpt>
+<wpt lat="1.050949723755835" lon="-77.77438304089624">
+  <name>V065</name>
+  <desc>validation p21 BA</desc>
+</wpt>
+<wpt lat="1.050668777443468" lon="-77.781102923085967">
+  <name>V066</name>
+  <desc>validation p22 BA</desc>
+</wpt>
+<wpt lat="1.047509160952037" lon="-77.782979788830474">
+  <name>V067</name>
+  <desc>validation p23 BA</desc>
+</wpt>
+<wpt lat="1.045613068243308" lon="-77.784320957941432">
+  <name>V068</name>
+  <desc>validation p24 BA</desc>
+</wpt>
+<wpt lat="1.04563136756218" lon="-77.772403666614693">
+  <name>V069</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.05518476470364" lon="-77.776988030999306">
+  <name>V070</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.050219753057988" lon="-77.77984778643102">
+  <name>V071</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.042651704349356" lon="-77.774549669883271">
+  <name>V072</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.053831460810744" lon="-77.777254776076049">
+  <name>V073</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.05328947438197" lon="-77.777791574032221">
+  <name>V074</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.041813621086097" lon="-77.791752212185841">
+  <name>V075</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.045992827440264" lon="-77.771956190206978">
+  <name>V076</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.052114065293737" lon="-77.779671465669864">
+  <name>V077</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.046870093074783" lon="-77.787996585947084">
+  <name>V078</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.04389296160641" lon="-77.788529681163098">
+  <name>V079</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.041101569303044" lon="-77.785568567519348">
+  <name>V080</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.046443105862293" lon="-77.772404895789734">
+  <name>V081</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.050949309219569" lon="-77.774651853951113">
+  <name>V082</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.049768515915467" lon="-77.780026307115392">
+  <name>V083</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.051845011499238" lon="-77.778685411588114">
+  <name>V084</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.047053511797079" lon="-77.786025603126987">
+  <name>V085</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.050501797277841" lon="-77.772411055980754">
+  <name>V086</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.04561747521757" lon="-77.781453658795584">
+  <name>V087</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.0447261401677" lon="-77.774552805461695">
+  <name>V088</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.046149667850486" lon="-77.787278669391412">
+  <name>V089</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.04878454303999" lon="-77.774738166869781">
+  <name>V090</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.044532558241505" lon="-77.783154478051415">
+  <name>V091</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.032524671996559" lon="-77.791290199892714">
+  <name>V092</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.04995124931475" lon="-77.778503318825756">
+  <name>V093</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.029634630462424" lon="-77.793884314709885">
+  <name>V094</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.05121145166086" lon="-77.780118108745015">
+  <name>V095</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.03026677859954" lon="-77.793347652748622">
+  <name>V096</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.043812124290825" lon="-77.782436560474167">
+  <name>V097</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.053740852426216" lon="-77.777523450510145">
+  <name>V098</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.05400851720933" lon="-77.779405546060929">
+  <name>V099</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.047423244681278" lon="-77.780201948836421">
+  <name>V100</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.045448370302974" lon="-77.774105876459771">
+  <name>V101</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.049054983604294" lon="-77.774828182187335">
+  <name>V102</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.039202206819732" lon="-77.789060198747222">
+  <name>V103</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.043723032037608" lon="-77.781719598699382">
+  <name>V104</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.035502056274708" lon="-77.790577858626961">
+  <name>V105</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.045164726240231" lon="-77.782617816622064">
+  <name>V106</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.048513413057529" lon="-77.775096172840023">
+  <name>V107</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.044274077362318" lon="-77.775268956166201">
+  <name>V108</name>
+  <desc>validation p1 AR</desc>
+</wpt>
+<wpt lat="1.055364455581542" lon="-77.777436327442317">
+  <name>V109</name>
+  <desc>validation p2 AR</desc>
+</wpt>
+<wpt lat="1.052658681362416" lon="-77.777432194608892">
+  <name>V110</name>
+  <desc>validation p3 AR</desc>
+</wpt>
+<wpt lat="1.053288920036862" lon="-77.778149989888519">
+  <name>V111</name>
+  <desc>validation p4 AR</desc>
+</wpt>
+<wpt lat="1.045165552099478" lon="-77.782080197683257">
+  <name>V112</name>
+  <desc>validation p5 AR</desc>
+</wpt>
+<wpt lat="1.045900847278773" lon="-77.773120911744485">
+  <name>V113</name>
+  <desc>validation p6 AR</desc>
+</wpt>
+<wpt lat="1.02873585026473" lon="-77.791822134819995">
+  <name>V114</name>
+  <desc>validation p7 AR</desc>
+</wpt>
+<wpt lat="1.046350712171051" lon="-77.773838429638346">
+  <name>V115</name>
+  <desc>validation p8 AR</desc>
+</wpt>
+<wpt lat="1.044724629035393" lon="-77.775538450620033">
+  <name>V116</name>
+  <desc>validation p9 AR</desc>
+</wpt>
+<wpt lat="1.049959396435003" lon="-77.773216674170826">
+  <name>V117</name>
+  <desc>validation p10 AR</desc>
+</wpt>
+<wpt lat="1.029721693565154" lon="-77.795945274239386">
+  <name>V118</name>
+  <desc>validation p11 AR</desc>
+</wpt>
+<wpt lat="1.041643129523335" lon="-77.785300577608737">
+  <name>V119</name>
+  <desc>validation p12 AR</desc>
+</wpt>
+<wpt lat="1.044911607398361" lon="-77.771237715865567">
+  <name>V120</name>
+  <desc>validation p13 AR</desc>
+</wpt>
+<wpt lat="1.035680114703603" lon="-77.792101359035598">
+  <name>V121</name>
+  <desc>validation p14 AR</desc>
+</wpt>
+<wpt lat="1.052567657985748" lon="-77.777969680904619">
+  <name>V122</name>
+  <desc>validation p15 AR</desc>
+</wpt>
+<wpt lat="1.055182543458831" lon="-77.778421695850952">
+  <name>V123</name>
+  <desc>validation p16 AR</desc>
+</wpt>
+<wpt lat="1.045002349888041" lon="-77.770879433716942">
+  <name>V124</name>
+  <desc>validation p17 AR</desc>
+</wpt>
+<wpt lat="1.03928759905101" lon="-77.792196401368727">
+  <name>V125</name>
+  <desc>validation p18 AR</desc>
+</wpt>
+<wpt lat="1.045273616536202" lon="-77.770431819469408">
+  <name>V126</name>
+  <desc>validation p19 AR</desc>
+</wpt>
+<wpt lat="1.042536383730551" lon="-77.790946888096059">
+  <name>V127</name>
+  <desc>validation p20 AR</desc>
+</wpt>
+<wpt lat="1.046624042327151" lon="-77.772046750949826">
+  <name>V128</name>
+  <desc>validation p21 AR</desc>
+</wpt>
+<wpt lat="1.044175091472475" lon="-77.781003455470454">
+  <name>V129</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.036050577548477" lon="-77.785740157918639">
+  <name>V130</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.038843771724074" lon="-77.787536416929527">
+  <name>V131</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.046165923962535" lon="-77.776705488074398">
+  <name>V132</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.046978070282048" lon="-77.776437907078659">
+  <name>V133</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.035155754165812" lon="-77.781079459843397">
+  <name>V134</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.043094572483742" lon="-77.779836973822114">
+  <name>V135</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.039472779641564" lon="-77.789060607265">
+  <name>V136</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.044077335175666" lon="-77.785931482711192">
+  <name>V137</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.032533521768212" lon="-77.785466069516929">
+  <name>V138</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.047520328123475" lon="-77.775721895781984">
+  <name>V139</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.04255451724791" lon="-77.779119327935248">
+  <name>V140</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.03046101993602" lon="-77.784208529700052">
+  <name>V141</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.039927299248906" lon="-77.78673162915787">
+  <name>V142</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.026130336326653" lon="-77.785187694848673">
+  <name>V143</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.033610232048717" lon="-77.789141381811191">
+  <name>V144</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.038495318886467" lon="-77.779471619356045">
+  <name>V145</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.042646904679793" lon="-77.777685806576173">
+  <name>V146</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.033440200984309" lon="-77.782331330145084">
+  <name>V147</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.049680672310335" lon="-77.778502907095998">
+  <name>V148</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.047879582875205" lon="-77.776708087781159">
+  <name>V149</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.039571465725308" lon="-77.783505389715103">
+  <name>V150</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.031623990427463" lon="-77.790482432210695">
+  <name>V151</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.024776248940289" lon="-77.785992100593148">
+  <name>V152</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.040022972088506" lon="-77.78314765856183">
+  <name>V153</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.028112651534181" lon="-77.786445084122192">
+  <name>V154</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.047066747775762" lon="-77.777423687058757">
+  <name>V155</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.041193269885184" lon="-77.784583074297117">
+  <name>V156</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.048961893754395" lon="-77.776709731894712">
+  <name>V157</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.045438742980538" lon="-77.780378145026702">
+  <name>V158</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.02982574313278" lon="-77.786806052836027">
+  <name>V159</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.042001972666061" lon="-77.786555559509054">
+  <name>V160</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.038942860601955" lon="-77.781712378756509">
+  <name>V161</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.025319423778431" lon="-77.784648872761466">
+  <name>V162</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.031896196030132" lon="-77.789407616492966">
+  <name>V163</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.034162961318341" lon="-77.781525986088525">
+  <name>V164</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.02820623017608" lon="-77.784205161568693">
+  <name>V165</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.04046789812349" lon="-77.787090856162692">
+  <name>V166</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.0449766315323" lon="-77.787635299114655">
+  <name>V167</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.043814873131583" lon="-77.780644495980823">
+  <name>V168</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.028382818757637" lon="-77.786714294441325">
+  <name>V169</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.031724925414677" lon="-77.783403995805287">
+  <name>V170</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.040021602072294" lon="-77.78404368703012">
+  <name>V171</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.042179332432916" lon="-77.788527084962297">
+  <name>V172</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.049499873319386" lon="-77.778771443973554">
+  <name>V173</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.043005066723354" lon="-77.779388820147588">
+  <name>V174</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.043084405408554" lon="-77.786467595217289">
+  <name>V175</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.028563608004001" lon="-77.78644575741103">
+  <name>V176</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.043544709098988" lon="-77.780375276416819">
+  <name>V177</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.048508861781372" lon="-77.778053105223123">
+  <name>V178</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.039664122119006" lon="-77.781892672580028">
+  <name>V179</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.025226124676532" lon="-77.786709588188543">
+  <name>V180</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.046429616070906" lon="-77.781186080296521">
+  <name>V181</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.036136944498921" lon="-77.78824915767828">
+  <name>V182</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.039295823504644" lon="-77.786820278568158">
+  <name>V183</name>
+  <desc>validation p1 PA</desc>
+</wpt>
+<wpt lat="1.037039128474343" lon="-77.788071311249595">
+  <name>V184</name>
+  <desc>validation p2 PA</desc>
+</wpt>
+<wpt lat="1.045531412076341" lon="-77.778765418171545">
+  <name>V185</name>
+  <desc>validation p3 PA</desc>
+</wpt>
+<wpt lat="1.036496478567024" lon="-77.789056119421801">
+  <name>V186</name>
+  <desc>validation p4 PA</desc>
+</wpt>
+<wpt lat="1.04345410491305" lon="-77.780643949997">
+  <name>V187</name>
+  <desc>validation p5 PA</desc>
+</wpt>
+<wpt lat="1.044890158947852" lon="-77.785215891741501">
+  <name>V188</name>
+  <desc>validation p6 PA</desc>
+</wpt>
+<wpt lat="1.026759511439222" lon="-77.786622270204361">
+  <name>V189</name>
+  <desc>validation p7 PA</desc>
+</wpt>
+<wpt lat="1.041016863397072" lon="-77.781984317181099">
+  <name>V190</name>
+  <desc>validation p8 PA</desc>
+</wpt>
+<wpt lat="1.043733744226572" lon="-77.774730513320151">
+  <name>V191</name>
+  <desc>validation p9 PA</desc>
+</wpt>
+<wpt lat="1.044977182592498" lon="-77.78727688920246">
+  <name>V192</name>
+  <desc>validation p10 PA</desc>
+</wpt>
+<wpt lat="1.045625593714634" lon="-77.776167044311251">
+  <name>V193</name>
+  <desc>validation p11 PA</desc>
+</wpt>
+<wpt lat="1.036768145141317" lon="-77.788339710215226">
+  <name>V194</name>
+  <desc>validation p12 PA</desc>
+</wpt>
+<wpt lat="1.029277944413667" lon="-77.791195733685242">
+  <name>V195</name>
+  <desc>validation p13 PA</desc>
+</wpt>
+<wpt lat="1.044978973255885" lon="-77.786112055681912">
+  <name>V196</name>
+  <desc>validation p14 PA</desc>
+</wpt>
+<wpt lat="1.032627114405713" lon="-77.78322614120097">
+  <name>V197</name>
+  <desc>validation p15 PA</desc>
+</wpt>
+<wpt lat="1.032265939610728" lon="-77.783494408760191">
+  <name>V198</name>
+  <desc>validation p16 PA</desc>
+</wpt>
+<wpt lat="1.045989252784481" lon="-77.774285904457571">
+  <name>V199</name>
+  <desc>validation p17 PA</desc>
+</wpt>
+<wpt lat="1.047698370794556" lon="-77.777245437541168">
+  <name>V200</name>
+  <desc>validation p18 PA</desc>
+</wpt>
+<wpt lat="1.034599875881594" lon="-77.790755705613734">
+  <name>V201</name>
+  <desc>validation p19 PA</desc>
+</wpt>
+<wpt lat="1.035054515411406" lon="-77.788337131854576">
+  <name>V202</name>
+  <desc>validation p20 PA</desc>
+</wpt>
+<wpt lat="1.041019604618771" lon="-77.780192253076905">
+  <name>V203</name>
+  <desc>validation p21 PA</desc>
+</wpt>
+<wpt lat="1.042372760773848" lon="-77.780015089774182">
+  <name>V204</name>
+  <desc>validation p22 PA</desc>
+</wpt>
+<wpt lat="1.053561992044719" lon="-77.776537530025607">
+  <name>V205</name>
+  <desc>validation p23 PA</desc>
+</wpt>
+<wpt lat="1.037944870153217" lon="-77.785563804096782">
+  <name>V206</name>
+  <desc>validation p24 PA</desc>
+</wpt>
+<wpt lat="1.034518687272291" lon="-77.784841828923149">
+  <name>V207</name>
+  <desc>validation p25 PA</desc>
+</wpt>
+<wpt lat="1.042467342665095" lon="-77.777147911657877">
+  <name>V208</name>
+  <desc>validation p26 PA</desc>
+</wpt>
+<wpt lat="1.035247581596664" lon="-77.780004357872301">
+  <name>V209</name>
+  <desc>validation p27 PA</desc>
+</wpt>
+<wpt lat="1.039849844221314" lon="-77.77839841607279">
+  <name>V210</name>
+  <desc>validation p28 PA</desc>
+</wpt>
+<wpt lat="1.045263860713496" lon="-77.77679372541418">
+  <name>V211</name>
+  <desc>validation p29 PA</desc>
+</wpt>
+<wpt lat="1.038837468929336" lon="-77.791658109952976">
+  <name>V212</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.045785593613388" lon="-77.789428578612728">
+  <name>V213</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.050052349414722" lon="-77.771424718990303">
+  <name>V214</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.034774794704609" lon="-77.794340037581748">
+  <name>V215</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.035140064190975" lon="-77.791383731491536">
+  <name>V216</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.033698377800814" lon="-77.790485544980385">
+  <name>V217</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.038658047038338" lon="-77.791030625108931">
+  <name>V218</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.049960362449572" lon="-77.772589442420866">
+  <name>V219</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.036225222421493" lon="-77.789503722027433">
+  <name>V220</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.036494701347534" lon="-77.790220944782675">
+  <name>V221</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.047887848558513" lon="-77.77133182799497">
+  <name>V222</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.038030135258056" lon="-77.788789623468347">
+  <name>V223</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.049601658874627" lon="-77.77124482431779">
+  <name>V224</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.044794320579522" lon="-77.788889458528658">
+  <name>V225</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.043622388580691" lon="-77.788529270952921">
+  <name>V226</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.029275227883253" lon="-77.7929877621836">
+  <name>V227</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.032969625950939" lon="-77.79523333719888">
+  <name>V228</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.049689231245515" lon="-77.77294744937889">
+  <name>V229</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.037398387991537" lon="-77.789057478014641">
+  <name>V230</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.036947159770664" lon="-77.789236002627348">
+  <name>V231</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.047529690059962" lon="-77.769628790029884">
+  <name>V232</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.047890464102323" lon="-77.769629336886297">
+  <name>V233</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.042177683126217" lon="-77.789602311202728">
+  <name>V234</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.050231217854553" lon="-77.772410644559045">
+  <name>V235</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.051313673708435" lon="-77.77232268623743">
+  <name>V236</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.048341156258355" lon="-77.769809230537803">
+  <name>V237</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.049060636933344" lon="-77.771154397752099">
+  <name>V238</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.029545119688454" lon="-77.793436173552379">
+  <name>V239</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.034960911825764" lon="-77.790577044562667">
+  <name>V240</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.028825362015821" lon="-77.792270276778467">
+  <name>V241</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.045156462589088" lon="-77.787993982623547">
+  <name>V242</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.038746318824754" lon="-77.792285185722406">
+  <name>V243</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.048338126232977" lon="-77.771780535405128">
+  <name>V244</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.036224675722439" lon="-77.789862129776935">
+  <name>V245</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.03847876168067" lon="-77.79031353789162">
+  <name>V246</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.044253863338985" lon="-77.788440625953669">
+  <name>V247</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.034510367526972" lon="-77.79030756113373">
+  <name>V248</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.047708425550879" lon="-77.770704321410463">
+  <name>V249</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.046809241839392" lon="-77.768910857493111">
+  <name>V250</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.050852481220072" lon="-77.778952710999121">
+  <name>V251</name>
+  <desc>validation p1 PC</desc>
+</wpt>
+<wpt lat="1.04515398170025" lon="-77.789606824128086">
+  <name>V252</name>
+  <desc>validation p2 PC</desc>
+</wpt>
+<wpt lat="1.034508320246557" lon="-77.791651586905559">
+  <name>V253</name>
+  <desc>validation p3 PC</desc>
+</wpt>
+<wpt lat="1.046625555102022" lon="-77.771061100149225">
+  <name>V254</name>
+  <desc>validation p4 PC</desc>
+</wpt>
+<wpt lat="1.045517226903966" lon="-77.787994530337045">
+  <name>V255</name>
+  <desc>validation p5 PC</desc>
+</wpt>
+<wpt lat="1.04897099489131" lon="-77.770795841780057">
+  <name>V256</name>
+  <desc>validation p6 PC</desc>
+</wpt>
+<wpt lat="1.03613311808054" lon="-77.790758012516307">
+  <name>V257</name>
+  <desc>validation p7 PC</desc>
+</wpt>
+<wpt lat="1.046988666510416" lon="-77.769538365211034">
+  <name>V258</name>
+  <desc>validation p8 PC</desc>
+</wpt>
+<wpt lat="1.048701516948967" lon="-77.770078592504817">
+  <name>V259</name>
+  <desc>validation p9 PC</desc>
+</wpt>
+<wpt lat="1.035413231336717" lon="-77.7896817043639">
+  <name>V260</name>
+  <desc>validation p10 PC</desc>
+</wpt>
+<wpt lat="1.049419617496445" lon="-77.772319806339084">
+  <name>V261</name>
+  <desc>validation p11 PC</desc>
+</wpt>
+<wpt lat="1.049602899935354" lon="-77.770438381149475">
+  <name>V262</name>
+  <desc>validation p12 PC</desc>
+</wpt>
+<wpt lat="1.048159943180073" lon="-77.770346586093098">
+  <name>V263</name>
+  <desc>validation p13 PC</desc>
+</wpt>
+<wpt lat="1.030629172406932" lon="-77.792272976847741">
+  <name>V264</name>
+  <desc>validation p14 PC</desc>
+</wpt>
+<wpt lat="1.03857045932255" lon="-77.789328052156591">
+  <name>V265</name>
+  <desc>validation p15 PC</desc>
+</wpt>
+<wpt lat="1.030982311296777" lon="-77.797291180004507">
+  <name>V266</name>
+  <desc>validation p16 PC</desc>
+</wpt>
+<wpt lat="1.043259698319896" lon="-77.789783155045242">
+  <name>V267</name>
+  <desc>validation p17 PC</desc>
+</wpt>
+<wpt lat="1.047345174943085" lon="-77.772316658126584">
+  <name>V268</name>
+  <desc>validation p18 PC</desc>
+</wpt>
+<wpt lat="1.049238541704108" lon="-77.772767555146302">
+  <name>V269</name>
+  <desc>validation p19 PC</desc>
+</wpt>
+<wpt lat="1.044793356042064" lon="-77.789516674225837">
+  <name>V270</name>
+  <desc>validation p20 PC</desc>
+</wpt>
+<wpt lat="1.036495384944164" lon="-77.789772935264992">
+  <name>V271</name>
+  <desc>validation p21 PC</desc>
+</wpt>
+<wpt lat="1.054368730959599" lon="-77.779764512554721">
+  <name>T001</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.036311174958342" lon="-77.792281512997789">
+  <name>T002</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.048055417182327" lon="-77.779665286639144">
+  <name>T003</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.034781212859029" lon="-77.79012876426026">
+  <name>T004</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.04590208444935" lon="-77.77231447174178">
+  <name>T005</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.046358273808143" lon="-77.768910174760265">
+  <name>T006</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.051214495287889" lon="-77.778146826202686">
+  <name>T007</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.037397293416859" lon="-77.789774294059271">
+  <name>T008</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.02865095146291" lon="-77.788327534696847">
+  <name>T009</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.05166421168899" lon="-77.778953948002084">
+  <name>T010</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.028378479657718" lon="-77.789581555889399">
+  <name>T011</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.02945981966359" lon="-77.790210385791625">
+  <name>T012</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.032246741753085" lon="-77.796128263821771">
+  <name>T013</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.046699916385271" lon="-77.781365697663517">
+  <name>T014</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.044094103715084" lon="-77.774999871109685">
+  <name>T015</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.047886471585054" lon="-77.772227874238908">
+  <name>T016</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.050313953341165" lon="-77.777249413481883">
+  <name>T017</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.046446405739537" lon="-77.770254384367334">
+  <name>T018</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.031085565770002" lon="-77.788689585090395">
+  <name>T019</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.029819088388873" lon="-77.791196543384046">
+  <name>T020</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.045267022460953" lon="-77.774732832811367">
+  <name>T021</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.05536237263432" lon="-77.778780387521365">
+  <name>T022</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.044171241193277" lon="-77.783512343400531">
+  <name>T023</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.048425839210891" lon="-77.773393553873987">
+  <name>T024</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.043375441859592" lon="-77.773117092189622">
+  <name>T025</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.051572220140316" lon="-77.780118658727673">
+  <name>T026</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.054643054543538" lon="-77.777345620236304">
+  <name>T027</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.047703055529857" lon="-77.77419889811668">
+  <name>T028</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.044543831465053" lon="-77.775806989710802">
+  <name>T029</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.028465685649126" lon="-77.791552925923725">
+  <name>T030</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.037939533642913" lon="-77.789058293737838">
+  <name>T031</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.042807918785781" lon="-77.790320084103328">
+  <name>T032</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.047524322162187" lon="-77.773123372051302">
+  <name>T033</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.042094224036077" lon="-77.785211656909155">
+  <name>T034</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.031709143663281" lon="-77.793797822421141">
+  <name>T035</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.046442005575762" lon="-77.77312173142252">
+  <name>T036</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.055815417945229" lon="-77.777437017279937">
+  <name>T037</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.043537974747792" lon="-77.784765827399326">
+  <name>T038</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.042561922706233" lon="-77.774280721314256">
+  <name>T039</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.034417174138389" lon="-77.79227866239701">
+  <name>T040</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.041455331967964" lon="-77.7901388314597">
+  <name>T041</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.05238464182944" lon="-77.779671878454877">
+  <name>T042</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.044705920416507" lon="-77.787724490995913">
+  <name>T043</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.04561485889227" lon="-77.78315611912177">
+  <name>T044</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.049234679404078" lon="-77.775276477450163">
+  <name>T045</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.031804780271619" lon="-77.79021389746103">
+  <name>T046</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.044800655855281" lon="-77.784767740967197">
+  <name>T047</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.032433663979995" lon="-77.791827674057103">
+  <name>T048</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.049046840760527" lon="-77.780114812814318">
+  <name>T049</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.031088420559732" lon="-77.786807942072542">
+  <name>T050</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.050413398533991" lon="-77.771246057860353">
+  <name>T051</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.046250471777484" lon="-77.780379376024214">
+  <name>T052</name>
+  <desc>training p1 PA</desc>
+</wpt>
+<wpt lat="1.030629988422327" lon="-77.791735368002122">
+  <name>T053</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.030812409601529" lon="-77.790391614187129">
+  <name>T054</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.030177540027264" lon="-77.792720308370193">
+  <name>T055</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.038926014291329" lon="-77.792733466321081">
+  <name>T056</name>
+  <desc>training p1 BA</desc>
+</wpt>
+<wpt lat="1.032706551958224" lon="-77.790304851994307">
+  <name>T057</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.040552463129976" lon="-77.790764680948385">
+  <name>T058</name>
+  <desc>training p1 PC</desc>
+</wpt>
+<wpt lat="1.04615339061103" lon="-77.784859396647377">
+  <name>T059</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.029453706228922" lon="-77.794242449338668">
+  <name>T060</name>
+  <desc>training p1 AR</desc>
+</wpt>
+<wpt lat="1.034230512061259" lon="-77.796400049459564">
+  <name>I001</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.032786108314545" lon="-77.797293888559082">
+  <name>I002</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.051660750863006" lon="-77.781194039021798">
+  <name>I003</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.038831709511058" lon="-77.795421373027096">
+  <name>I004</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.048492564686402" lon="-77.788626273444123">
+  <name>I005</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.036668516030397" lon="-77.794522093037045">
+  <name>I006</name>
+  <desc>inventory p2 BA</desc>
+</wpt>
+<wpt lat="1.04967072052329" lon="-77.784954349465963">
+  <name>I007</name>
+  <desc>inventory p3 BA</desc>
+</wpt>
+<wpt lat="1.048864661439705" lon="-77.781279383688656">
+  <name>I008</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.034957907476884" lon="-77.792548280946221">
+  <name>I009</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.046416791815016" lon="-77.789519140351885">
+  <name>I010</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.053376201179375" lon="-77.780031807783956">
+  <name>I011</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.032703145459436" lon="-77.792544892213726">
+  <name>I012</name>
+  <desc>inventory p1 BA</desc>
+</wpt>
+<wpt lat="1.047949069113062" lon="-77.790148688729033">
+  <name>I013</name>
+  <desc>inventory p2 BA</desc>
+</wpt>
+<wpt lat="1.039736218734121" lon="-77.793720310058575">
+  <name>I014</name>
+  <desc>inventory p3 BA</desc>
+</wpt>
+<wpt lat="1.045718124139622" lon="-77.774643911482627">
+  <name>I015</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.051663104399493" lon="-77.77967077793086">
+  <name>I016</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.049237438395014" lon="-77.773484391033136">
+  <name>I017</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.054551474585199" lon="-77.77824152263608">
+  <name>I018</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.047162724076289" lon="-77.773660451338188">
+  <name>I019</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.05157734001136" lon="-77.77680331625487">
+  <name>I020</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.041461923159992" lon="-77.785837920661081">
+  <name>I021</name>
+  <desc>inventory p2 AR</desc>
+</wpt>
+<wpt lat="1.046248405547175" lon="-77.781723426395956">
+  <name>I022</name>
+  <desc>inventory p3 AR</desc>
+</wpt>
+<wpt lat="1.031169498984205" lon="-77.792811396301147">
+  <name>I023</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.043803458771312" lon="-77.788081532750624">
+  <name>I024</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.045162798877634" lon="-77.78387225915948">
+  <name>I025</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.046692194619699" lon="-77.786383465600423">
+  <name>I026</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.04208653007746" lon="-77.790229389151307">
+  <name>I027</name>
+  <desc>inventory p1 AR</desc>
+</wpt>
+<wpt lat="1.029723597238313" lon="-77.794690860080024">
+  <name>I028</name>
+  <desc>inventory p2 AR</desc>
+</wpt>
+<wpt lat="1.045724034046032" lon="-77.770790920577696">
+  <name>I029</name>
+  <desc>inventory p3 AR</desc>
+</wpt>
+<wpt lat="1.044722567902409" lon="-77.77688250990046">
+  <name>I030</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.039837930354633" lon="-77.78619387819748">
+  <name>I031</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.044368526274364" lon="-77.772491360898528">
+  <name>I032</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.043356904327119" lon="-77.785213568008245">
+  <name>I033</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.041915625782257" lon="-77.784046548150883">
+  <name>I034</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.043374756113262" lon="-77.773565113645702">
+  <name>I035</name>
+  <desc>inventory p2 PA</desc>
+</wpt>
+<wpt lat="1.048061760011573" lon="-77.775543508930113">
+  <name>I036</name>
+  <desc>inventory p3 PA</desc>
+</wpt>
+<wpt lat="1.042821524851734" lon="-77.781449424335207">
+  <name>I037</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.041999774786232" lon="-77.787989198198005">
+  <name>I038</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.032448498668294" lon="-77.782061035094458">
+  <name>I039</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.032441697487927" lon="-77.786541162141191">
+  <name>I040</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.039654669568924" lon="-77.788075255678891">
+  <name>I041</name>
+  <desc>inventory p1 PA</desc>
+</wpt>
+<wpt lat="1.038037249970053" lon="-77.784130297978422">
+  <name>I042</name>
+  <desc>inventory p2 PA</desc>
+</wpt>
+<wpt lat="1.045620228247346" lon="-77.77966159069058">
+  <name>I043</name>
+  <desc>inventory p3 PA</desc>
+</wpt>
+</gpx>

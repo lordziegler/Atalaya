@@ -1,0 +1,38 @@
+# Shared settings for the Python and R random-forest pipelines (scripts/Sentinel2/0[2-6]_*.{py,R}).
+# Both languages read this file, so predictors, classes, folds and the tuning grid cannot drift apart.
+# Paths are relative to the project root.
+seed: 20261124
+features: data/Sentinel2/features_2022_2026.tif       # build_features_s2.py (EPSG:32617, 10 m)
+points: data/Sentinel2/training/points.csv             # sample_points_s2.py
+labels: data/Sentinel2/training/labels.csv             # photo-interpretation of ESRI ~0.6 m imagery, not field truth
+field_plots: data/Campo/parcelas_campo_MAGNA9377.gpkg  # layer "plots"; purpose == validation is never read
+reserve_area_ha: 579.68                                # geodesic area of the reserve polygon
+results: data/Sentinel2/results                        # outputs: <results>/<py|R>/<target>/
+
+# Pairs with |Spearman| >= max_abs_spearman were removed and 02_* asserts none is left: MSI (exact monotone
+# transform of NDMI, rho = -1), CIre (~NDRE, 0.9985), re3 (~nir08, 0.9975), SAVI (~EVI, 0.9965). A tree splits a
+# monotone transform identically, so a duplicate only doubles that variable's odds in each mtry draw and splits its
+# importance in two.
+predictors: [blue, green, red, re1, re2, nir, nir08, swir1, swir2,
+             NDVI, EVI, NDMI, NBR, NDRE, tex_nir,
+             elevation, slope, northness, eastness]
+max_abs_spearman: 0.995
+
+targets:
+  stratum:
+    classes: [BA, AR, PA, PC]   # map codes 1..4, same as the delivered estratos_9377.tif
+  species:                      # hierarchical stage 2: trained and predicted only inside `within`
+    within: [BA]
+    min_cover: 50               # dom_sp1_cov (%) needed to give a 10 m pixel one species label
+    min_per_class: 10           # rarer labels are dropped; merge them first through `groups`
+    groups: {}                  # optional "species: group" map, e.g. {"Weinmannia pubescens": Weinmannia}
+
+cv:
+  block_m: 600   # block side; fold = (block_row + 2 * block_col) mod folds + 1, so neighbouring blocks never share a fold
+  folds: 5
+rf:
+  trees: 500
+  mtry: [2, 4, 6, 9, 13]        # sklearn max_features (int) == ranger mtry; 4 = floor(sqrt(19)), the default
+  min_n: [2, 5, 10]             # sklearn min_samples_split == ranger min.node.size (parsnip min_n)
+  perm_repeats: 10              # permutation importance repeats per held-out fold
+bootstrap: 2000                 # spatial-block bootstrap replicates for the 95 % intervals
