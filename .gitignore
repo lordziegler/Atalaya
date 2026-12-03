@@ -9,5 +9,6 @@ __pycache__/
 **/esri_32617.tif
 **/training/sheets/
 
-# Third-party PDFs; citations in docs/Poligono/HANDOFF-poligono-RNSC-Pueblo-Viejo.md
-docs/Poligono/**/*.pdf
+# Working notes, third-party sources and superseded runs: kept local
+docs/
+archive/
