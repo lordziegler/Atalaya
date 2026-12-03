@@ -24,7 +24,7 @@ independently would compare two versions of the feature engineering, not two ran
 ## Install
 
 ```bash
-uv venv --system-site-packages .venv          # needs the system GDAL Python bindings (osgeo)
+uv venv --python-preference only-system --system-site-packages .venv   # needs the system GDAL Python bindings (osgeo)
 uv pip install --python .venv/bin/python -r scripts/Sentinel2/requirements.txt
 Rscript scripts/Sentinel2/requirements.R
 ```

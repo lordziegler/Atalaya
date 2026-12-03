@@ -41,7 +41,7 @@ The trained models and the feature stack are in the repository, so mapping needs
 
 ```bash
 git clone https://github.com/lordziegler/Atalaya.git && cd Atalaya
-uv venv --system-site-packages .venv          # GDAL Python bindings come from the system
+uv venv --python-preference only-system --system-site-packages .venv   # GDAL bindings are in the system Python
 uv pip install --python .venv/bin/python -r scripts/Sentinel2/requirements.txt
 
 # Predict the strata map: class, probabilities, dissimilarity index and area of applicability
